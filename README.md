@@ -2,7 +2,11 @@
 
 Formation / orientation pour **Concepteur Développeur d'Applications** à l'ère de l'IA.
 
-## Démarrer
+## Démo en ligne
+
+➡️ [https://wazabi64000.github.io/concepteur-de-solutions-num-riques-assist-par-l-IA./](https://wazabi64000.github.io/concepteur-de-solutions-num-riques-assist-par-l-IA./)
+
+## Démarrer en local
 
 Ouvrez **`index.html`** (page d'accueil) dans le navigateur.
 
