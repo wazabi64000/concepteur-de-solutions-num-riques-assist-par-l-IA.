@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#463F3A"/>
+      <stop offset="100%" style="stop-color:#6B5B95"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="16" fill="url(#g)"/>
+  <text x="60" y="70" text-anchor="middle" fill="#F4F3EE" font-size="36" font-family="sans-serif" font-weight="bold">IA</text>
+</svg>

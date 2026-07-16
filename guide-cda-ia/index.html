@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guide interactif — Concepteur Développeur d'Applications à l'ère de l'IA (2026-2030)">
+  <title>CDA × IA — Guide de carrière 2026-2030</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#slide-1">Aller au contenu</a>
+
+  <!-- Progression globale -->
+  <div class="progress-rail" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progression du guide" id="progress-rail">
+    <div class="progress-rail__fill" id="progress-fill"></div>
+    <div class="progress-rail__steps" id="progress-steps" aria-hidden="true"></div>
+  </div>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="topbar__left">
+      <a class="topbar__hub" href="../index.html">Accueil</a>
+      <button class="topbar__brand" id="btn-home" type="button" aria-label="Retour au début du guide">
+        <span class="topbar__mark" aria-hidden="true"></span>
+        Guide
+      </button>
+    </div>
+    <div class="topbar__center">
+      <span class="topbar__slide-title" id="slide-title">Pourquoi devenir CDA ?</span>
+      <span class="topbar__counter" id="slide-counter" aria-live="polite">01 / 15</span>
+    </div>
+    <div class="topbar__right">
+      <nav class="hub-nav hub-nav--compact" aria-label="Navigation entre parcours">
+        <a class="hub-nav__link" href="../cours-cda-ia/index.html">Cours</a>
+        <a class="hub-nav__link hub-nav__link--active" href="index.html" aria-current="page">Guide</a>
+      </nav>
+      <span class="topbar__percent" id="progress-percent" aria-live="polite">7%</span>
+      <button class="topbar__toc" id="btn-toc" type="button" aria-expanded="false" aria-controls="toc-panel">
+        Sommaire
+      </button>
+    </div>
+  </header>
+
+  <!-- Table of contents -->
+  <aside class="toc" id="toc-panel" aria-label="Sommaire" hidden>
+    <div class="toc__inner">
+      <h2 class="toc__title">Sommaire</h2>
+      <nav class="toc__nav" id="toc-nav"></nav>
+      <button class="toc__close" id="btn-toc-close" type="button">Fermer</button>
+    </div>
+  </aside>
+  <div class="toc-backdrop" id="toc-backdrop" hidden></div>
+
+  <!-- Slides -->
+  <main class="deck" id="deck">
+
+    <!-- SLIDE 1 — Hero -->
+    <section class="slide slide--hero is-active" id="slide-1" data-title="Pourquoi devenir CDA ?" aria-label="Slide 1">
+      <div class="slide__inner">
+        <p class="eyebrow reveal">Guide de carrière · 2026–2030</p>
+        <h1 class="display reveal reveal-delay-1">
+          Pourquoi devenir<br>
+          <em>Concepteur Développeur</em><br>
+          aujourd’hui ?
+        </h1>
+        <p class="lead reveal reveal-delay-2">
+          L’IA change le métier. Elle ne le fait pas disparaître.
+          Ce guide vous accompagne pour comprendre le terrain, choisir vos priorités
+          et construire une trajectoire réaliste.
+        </p>
+        <div class="hero-stats reveal reveal-delay-3">
+          <div class="hero-stat">
+            <span class="hero-stat__value">15</span>
+            <span class="hero-stat__label">étapes</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat__value">~20 min</span>
+            <span class="hero-stat__label">de lecture</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat__value">0 bullshit</span>
+            <span class="hero-stat__label">juste le terrain</span>
+          </div>
+        </div>
+        <p class="hint reveal reveal-delay-4">Appuyez sur <kbd>→</kbd> ou cliquez sur Suivant</p>
+      </div>
+      <div class="slide__visual hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 420 420" class="hero-svg">
+          <defs>
+            <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#8B7355"/>
+              <stop offset="100%" stop-color="#6B5B95"/>
+            </linearGradient>
+          </defs>
+          <circle cx="210" cy="210" r="160" fill="none" stroke="url(#hg)" stroke-width="1.5" opacity=".35"/>
+          <circle cx="210" cy="210" r="110" fill="none" stroke="#463F3A" stroke-width="1" opacity=".2"/>
+          <rect x="150" y="150" width="120" height="120" rx="28" fill="#463F3A" opacity=".9"/>
+          <path d="M180 230 L210 170 L240 230 Z" fill="none" stroke="#F4F3EE" stroke-width="3"/>
+          <circle cx="210" cy="215" r="10" fill="#F4F3EE"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- SLIDE 2 — Le métier a changé -->
+    <section class="slide" id="slide-2" data-title="Le métier a changé" aria-label="Slide 2">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Mutation du métier</p>
+        <h2 class="title reveal reveal-delay-1">Le métier a changé.<br>Pas disparu.</h2>
+        <p class="subtitle reveal reveal-delay-2">
+          L’IA accélère l’écriture du code. Elle ne remplace pas la conception,
+          le jugement, ni la responsabilité.
+        </p>
+
+        <div class="split reveal reveal-delay-3">
+          <div class="split__col">
+            <h3 class="split__label">Avant</h3>
+            <ul class="clean-list">
+              <li>Beaucoup de code répétitif</li>
+              <li>Valeur = lignes produites</li>
+              <li>Spécialisation étroite</li>
+              <li>Outils stables pendant des années</li>
+            </ul>
+          </div>
+          <div class="split__divider" aria-hidden="true"></div>
+          <div class="split__col">
+            <h3 class="split__label split__label--accent">Maintenant</h3>
+            <ul class="clean-list">
+              <li>Moins de boilerplate, plus de conception</li>
+              <li>Valeur = solutions utiles et fiables</li>
+              <li>Profil hybride (dev + IA + cloud)</li>
+              <li>Outils qui évoluent chaque trimestre</li>
+            </ul>
+          </div>
+        </div>
+
+        <blockquote class="quote reveal reveal-delay-4">
+          « Le développeur indispensable n’est plus celui qui tape le plus vite —
+          c’est celui qui décide quoi construire, et comment le faire tenir. »
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- SLIDE 3 — Idées reçues -->
+    <section class="slide" id="slide-3" data-title="Les idées reçues" aria-label="Slide 3">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Clarifier les peurs</p>
+        <h2 class="title reveal reveal-delay-1">Quatre idées reçues<br>à déconstruire</h2>
+        <p class="subtitle reveal reveal-delay-2">Honnêtes, mais incomplètes. Voici ce que le terrain montre vraiment.</p>
+
+        <div class="myth-grid reveal reveal-delay-3">
+          <article class="myth-card">
+            <p class="myth-card__claim">« L’IA va remplacer les développeurs »</p>
+            <p class="myth-card__truth">Elle remplace des <em>tâches</em>, pas le métier. Conception, sécurité, contexte métier : encore humains.</p>
+          </article>
+          <article class="myth-card">
+            <p class="myth-card__claim">« Il faut être un génie »</p>
+            <p class="myth-card__truth">Il faut de la méthode, de la curiosité et de la régularité. La plupart des bons CDA ont appris progressivement.</p>
+          </article>
+          <article class="myth-card">
+            <p class="myth-card__claim">« Il faut être fort en maths »</p>
+            <p class="myth-card__truth">Utile en data / IA avancée. Pour le web, le mobile et la plupart des apps métier : logique &gt; maths pures.</p>
+          </article>
+          <article class="myth-card">
+            <p class="myth-card__claim">« C’est trop tard »</p>
+            <p class="myth-card__truth">Le marché recrute encore. Ce qui compte : un portfolio sérieux et la capacité à apprendre vite.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4 — Marché français -->
+    <section class="slide" id="slide-4" data-title="Le marché réel" aria-label="Slide 4">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Sources : Apec 2026 · RNCP37873 · Job Bank CA</p>
+        <h2 class="title reveal reveal-delay-1">Le marché réel<br>France · Europe · Canada</h2>
+        <p class="subtitle reveal reveal-delay-2">
+          Des chiffres publics, pas des promesses. Le numérique recrute encore —
+          mais de façon plus sélective qu’en 2021–2023.
+        </p>
+
+        <div class="kpi-row reveal reveal-delay-3">
+          <div class="kpi">
+            <span class="kpi__value">61 160</span>
+            <span class="kpi__label">Recrutements cadres IT prévus en France en 2026 (Apec, +4 %)</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi__value">305 800</span>
+            <span class="kpi__label">Recrutements cadres tous métiers prévus en 2026 (Apec)</span>
+          </div>
+        </div>
+
+        <div class="market-grid reveal reveal-delay-3">
+          <article class="market-card">
+            <h3>France</h3>
+            <p>Apec, France Travail, WTTJ, Malt. ESN : Capgemini, Sopra Steria, Accenture, CGI…</p>
+          </article>
+          <article class="market-card">
+            <h3>Europe</h3>
+            <p>EURES + Blue Card. Objectif Digital Decade : 20 M de spécialistes ICT d’ici 2030.</p>
+          </article>
+          <article class="market-card">
+            <h3>Canada</h3>
+            <p>Job Bank NOC 21232. Perspectives nationales équilibrées ; Ontario parfois « Limited ».</p>
+          </article>
+          <article class="market-card">
+            <h3>Titre CDA</h3>
+            <p>RNCP37873 — niveau 6 — valide jusqu’au 18/12/2028 (France Compétences).</p>
+          </article>
+        </div>
+
+        <p class="caption reveal reveal-delay-4">
+          Sources : apec.fr · francecompetences.fr/recherche/rncp/37873 · jobbank.gc.ca · digital-strategy.ec.europa.eu
+        </p>
+      </div>
+    </section>
+
+    <!-- SLIDE 5 — Compétences -->
+    <section class="slide" id="slide-5" data-title="Les compétences" aria-label="Slide 5">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Ce qui compte vraiment</p>
+        <h2 class="title reveal reveal-delay-1">Les compétences qui<br>feront la différence</h2>
+        <p class="subtitle reveal reveal-delay-2">Technique et humain. Les deux. Toujours.</p>
+
+        <div class="skill-columns reveal reveal-delay-3">
+          <div class="skill-col">
+            <h3 class="skill-col__title">Technique</h3>
+            <div class="skill-pills">
+              <span class="pill">Développement</span>
+              <span class="pill">Architecture</span>
+              <span class="pill">Cybersécurité</span>
+              <span class="pill">IA</span>
+              <span class="pill">Cloud</span>
+            </div>
+          </div>
+          <div class="skill-col">
+            <h3 class="skill-col__title">Humain</h3>
+            <div class="skill-pills">
+              <span class="pill pill--soft">Communication</span>
+              <span class="pill pill--soft">Travail en équipe</span>
+              <span class="pill pill--soft">Esprit critique</span>
+              <span class="pill pill--soft">Curiosité</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bars reveal reveal-delay-4" aria-hidden="true">
+          <div class="bar"><span>Conception &amp; architecture</span><div class="bar__track"><div class="bar__fill" style="--w:92%"></div></div></div>
+          <div class="bar"><span>Code &amp; intégration IA</span><div class="bar__track"><div class="bar__fill" style="--w:78%"></div></div></div>
+          <div class="bar"><span>Communication métier</span><div class="bar__track"><div class="bar__fill" style="--w:85%"></div></div></div>
+          <div class="bar"><span>Sécurité &amp; qualité</span><div class="bar__track"><div class="bar__fill" style="--w:80%"></div></div></div>
+        </div>
+        <p class="caption reveal reveal-delay-4">Importance relative perçue par les recruteurs (indicatif, 2026)</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 6 — IA collègue -->
+    <section class="slide" id="slide-6" data-title="L'IA, votre collègue" aria-label="Slide 6">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Outils du quotidien</p>
+        <h2 class="title reveal reveal-delay-1">L’IA est votre<br>futur collègue</h2>
+        <p class="subtitle reveal reveal-delay-2">
+          Utilisez-la pour accélérer. Gardez le contrôle. Ne devenez pas dépendant.
+        </p>
+
+        <div class="tools-grid reveal reveal-delay-3">
+          <article class="tool-card">
+            <h3>ChatGPT</h3>
+            <p>Expliquer, débloquer, reformuler. Idéal pour apprendre et structurer.</p>
+          </article>
+          <article class="tool-card">
+            <h3>Cursor</h3>
+            <p>Coder dans le contexte du projet. Puissant — exige une relecture attentive.</p>
+          </article>
+          <article class="tool-card">
+            <h3>GitHub Copilot</h3>
+            <p>Suggestions en ligne. Excellent pour le boilerplate, pas pour l’architecture.</p>
+          </article>
+          <article class="tool-card">
+            <h3>Claude</h3>
+            <p>Analyse de longs fichiers, revue de code, rédaction technique soignée.</p>
+          </article>
+          <article class="tool-card">
+            <h3>Gemini</h3>
+            <p>Recherche, multimodalité, exploration rapide d’options techniques.</p>
+          </article>
+          <article class="tool-card tool-card--rule">
+            <h3>La règle d’or</h3>
+            <p>Si vous ne savez pas expliquer le code généré, vous ne le déployez pas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7 — Projets qui impressionnent -->
+    <section class="slide" id="slide-7" data-title="Projets qui impressionnent" aria-label="Slide 7">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Portfolio projet</p>
+        <h2 class="title reveal reveal-delay-1">Les projets qui<br>impressionnent un recruteur</h2>
+        <p class="subtitle reveal reveal-delay-2">Moins de tutos clonés. Plus de problèmes réels résolus jusqu’au bout.</p>
+
+        <div class="project-stack reveal reveal-delay-3">
+          <article class="project">
+            <div class="project__num">01</div>
+            <div class="project__body">
+              <h3>Application métier full-stack déployée</h3>
+              <p><strong>Objectif :</strong> CRUD + auth + API + BDD, en ligne.</p>
+              <p><strong>Compétences :</strong> frontend, backend, déploiement, sécurité de base.</p>
+              <p class="project__see">Le recruteur voit : vous livrez vraiment.</p>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project__num">02</div>
+            <div class="project__body">
+              <h3>Assistant IA sur vos propres données (RAG)</h3>
+              <p><strong>Objectif :</strong> chatbot qui répond à partir de documents métier.</p>
+              <p><strong>Compétences :</strong> API LLM, prompt, indexation, UX.</p>
+              <p class="project__see">Le recruteur voit : vous intégrez l’IA utilement.</p>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project__num">03</div>
+            <div class="project__body">
+              <h3>Projet avec CI/CD et tests</h3>
+              <p><strong>Objectif :</strong> pipeline GitHub Actions + tests + preview.</p>
+              <p><strong>Compétences :</strong> Git, qualité, automatisation.</p>
+              <p class="project__see">Le recruteur voit : maturité d’équipe.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 8 — Portfolio -->
+    <section class="slide" id="slide-8" data-title="Construire un portfolio" aria-label="Slide 8">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Votre vitrine</p>
+        <h2 class="title reveal reveal-delay-1">Construire un portfolio<br>qui parle pour vous</h2>
+        <p class="subtitle reveal reveal-delay-2">Six briques. Pas besoin de tout perfectionner le premier mois.</p>
+
+        <div class="hex-grid reveal reveal-delay-3">
+          <div class="hex"><strong>GitHub</strong><span>Repos propres, README clairs</span></div>
+          <div class="hex"><strong>LinkedIn</strong><span>parcours lisible, projets datés</span></div>
+          <div class="hex"><strong>Site perso</strong><span>3 projets max, bien présentés</span></div>
+          <div class="hex"><strong>Documentation</strong><span>comment lancer, quoi tester</span></div>
+          <div class="hex"><strong>Vidéos</strong><span>démo 60–90 secondes</span></div>
+          <div class="hex"><strong>Déploiement</strong><span>URL live &gt; zip local</span></div>
+        </div>
+
+        <blockquote class="quote quote--compact reveal reveal-delay-4">
+          Un projet terminé et déployé bat dix tutoriels à moitié suivis.
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- SLIDE 9 — Salarié ou entrepreneur -->
+    <section class="slide" id="slide-9" data-title="Salarié ou entrepreneur ?" aria-label="Slide 9">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Statuts</p>
+        <h2 class="title reveal reveal-delay-1">Salarié ou entrepreneur ?</h2>
+        <p class="subtitle reveal reveal-delay-2">Pas de bon statut absolu. Un bon statut pour <em>votre</em> situation.</p>
+
+        <div class="table-wrap reveal reveal-delay-3">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>Statut</th>
+                <th>Pour qui</th>
+                <th>Avantage</th>
+                <th>Vigilance</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>CDI</strong></td>
+                <td>Début de carrière, apprentissage</td>
+                <td>Stabilité, équipe, formation</td>
+                <td>Moins de flexibilité</td>
+              </tr>
+              <tr>
+                <td><strong>Freelance</strong></td>
+                <td>Expérience + réseau</td>
+                <td>Autonomie, TJM potentiellement élevé</td>
+                <td>Prospection, irrégularité</td>
+              </tr>
+              <tr>
+                <td><strong>Micro-entreprise</strong></td>
+                <td>Tester le freelance</td>
+                <td>Simple, charges prévisibles</td>
+                <td>Plafonds de CA</td>
+              </tr>
+              <tr>
+                <td><strong>EURL</strong></td>
+                <td>CA qui dépasse la micro</td>
+                <td>Patrimoine protégé</td>
+                <td>Comptabilité plus lourde</td>
+              </tr>
+              <tr>
+                <td><strong>SASU</strong></td>
+                <td>Freelance établi, CA significatif</td>
+                <td>Flexibilité, image pro</td>
+                <td>Charges sociales élevées</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="caption reveal reveal-delay-4">Conseil : commencez souvent en CDI. Le freelance se construit sur de la crédibilité.</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 10 — Erreurs -->
+    <section class="slide" id="slide-10" data-title="Les erreurs fréquentes" aria-label="Slide 10">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Pièges classiques</p>
+        <h2 class="title reveal reveal-delay-1">Les erreurs les<br>plus fréquentes</h2>
+        <p class="subtitle reveal reveal-delay-2">Les reconnaître tôt, c’est gagner des mois.</p>
+
+        <div class="error-list reveal reveal-delay-3">
+          <div class="error-item"><span class="error-item__x" aria-hidden="true">×</span><div><strong>Copier du code IA sans le lire</strong><p>Bugs invisibles, failles, dépendance totale.</p></div></div>
+          <div class="error-item"><span class="error-item__x" aria-hidden="true">×</span><div><strong>Ne rien comprendre de ce qu’on livre</strong><p>Injouable en entretien et en production.</p></div></div>
+          <div class="error-item"><span class="error-item__x" aria-hidden="true">×</span><div><strong>Ignorer Git</strong><p>Sans historique, pas de collaboration sérieuse.</p></div></div>
+          <div class="error-item"><span class="error-item__x" aria-hidden="true">×</span><div><strong>Ignorer Linux / le terminal</strong><p>Déploiement, serveurs, scripts : incontournables.</p></div></div>
+          <div class="error-item"><span class="error-item__x" aria-hidden="true">×</span><div><strong>Ne jamais terminer un projet</strong><p>Les recruteurs cherchent des fins, pas des débuts.</p></div></div>
+          <div class="error-item"><span class="error-item__x" aria-hidden="true">×</span><div><strong>Apprendre 15 technologies à la fois</strong><p>Maîtrisez peu, profondément. Puis élargissez.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 11 — Lois -->
+    <section class="slide" id="slide-11" data-title="Les lois à connaître" aria-label="Slide 11">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Cadre légal (version simple)</p>
+        <h2 class="title reveal reveal-delay-1">Les lois à connaître<br>sans être juriste</h2>
+        <p class="subtitle reveal reveal-delay-2">Assez pour ne pas vous mettre en danger. Pas assez pour remplacer un avocat.</p>
+
+        <div class="law-grid reveal reveal-delay-3">
+          <article class="law-card"><h3>RGPD</h3><p>Données personnelles : consentement, minimisation, droit à l’effacement.</p></article>
+          <article class="law-card"><h3>Licences</h3><p>MIT, Apache, GPL… lisez avant d’intégrer une librairie dans un produit.</p></article>
+          <article class="law-card"><h3>Droits d’auteur</h3><p>Le code a un auteur. En CDI, c’est souvent l’employeur. En freelance, le contrat décide.</p></article>
+          <article class="law-card"><h3>Contrats</h3><p>Périmètre, délais, propriété du code, maintenance : tout doit être écrit.</p></article>
+          <article class="law-card"><h3>CGV &amp; facturation</h3><p>Obligatoire en freelance. Mentions légales, délais de paiement, TVA.</p></article>
+          <article class="law-card"><h3>Assurances</h3><p>RC Pro recommandée dès que vous facturez. Responsabilité = réel.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 12 — Plan de carrière -->
+    <section class="slide" id="slide-12" data-title="Roadmap réelle" aria-label="Slide 12">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Alignée RNCP37873 + marché</p>
+        <h2 class="title reveal reveal-delay-1">Roadmap concrète<br>pas un rêve</h2>
+        <p class="subtitle reveal reveal-delay-2">Basée sur les 3 blocs du titre CDA et les attentes Apec / Job Bank.</p>
+
+        <ol class="timeline reveal reveal-delay-3">
+          <li class="timeline__item">
+            <span class="timeline__year">0–3 mois</span>
+            <div>
+              <strong>Fondations (BC01)</strong>
+              <p>HTML/CSS/JS, Git, un langage serveur, SQL, première API.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__year">3–6 mois</span>
+            <div>
+              <strong>Conception sécurisée (BC02)</strong>
+              <p>Architecture en couches, auth, OWASP, projet full-stack déployé.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__year">6–12 mois</span>
+            <div>
+              <strong>Déploiement (BC03)</strong>
+              <p>Docker, CI, stage/CDI/ESN, portfolio 2–3 projets finis.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__year">An 2–3</span>
+            <div>
+              <strong>Différenciation</strong>
+              <p>Cloud, cyber ou IA applicative. Certif cloud optionnelle. Réseau.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__year">International</span>
+            <div>
+              <strong>EU / Canada (optionnel)</strong>
+              <p>Après 12–24 mois d’XP. EURES / Blue Card ou Job Bank + IRCC.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SLIDE 13 — Spécialisations -->
+    <section class="slide" id="slide-13" data-title="Spécialisations" aria-label="Slide 13">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Passerelles</p>
+        <h2 class="title reveal reveal-delay-1">Les spécialisations<br>possibles</h2>
+        <p class="subtitle reveal reveal-delay-2">Vous n’êtes pas enfermé. Les métiers se croisent.</p>
+
+        <div class="spec-map reveal reveal-delay-3">
+          <div class="spec-hub">CDA</div>
+          <div class="spec-node" style="--i:0">Web</div>
+          <div class="spec-node" style="--i:1">Frontend</div>
+          <div class="spec-node" style="--i:2">Backend</div>
+          <div class="spec-node" style="--i:3">Mobile</div>
+          <div class="spec-node" style="--i:4">Cloud</div>
+          <div class="spec-node" style="--i:5">DevOps</div>
+          <div class="spec-node" style="--i:6">Cybersécurité</div>
+          <div class="spec-node" style="--i:7">IA</div>
+          <div class="spec-node" style="--i:8">Data</div>
+          <div class="spec-node" style="--i:9">Architecture</div>
+        </div>
+
+        <div class="bridge-note reveal reveal-delay-4">
+          <p><strong>Exemple de passerelle :</strong> Backend → Cloud → DevOps → Platform.</p>
+          <p><strong>Autre :</strong> Full-stack → IA applicative → Architecture.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 14 — Qualités -->
+    <section class="slide" id="slide-14" data-title="Les qualités durables" aria-label="Slide 14">
+      <div class="slide__inner slide__inner--wide">
+        <p class="eyebrow reveal">Ce qui reste quand les stacks changent</p>
+        <h2 class="title reveal reveal-delay-1">Les qualités qui feront<br>toujours la différence</h2>
+
+        <div class="qualities reveal reveal-delay-2">
+          <div class="quality"><span class="quality__n">01</span><strong>Résolution de problèmes</strong><p>Découper, tester, itérer.</p></div>
+          <div class="quality"><span class="quality__n">02</span><strong>Communication</strong><p>Expliquer clairement, écouter vraiment.</p></div>
+          <div class="quality"><span class="quality__n">03</span><strong>Adaptation</strong><p>Changer d’outil sans paniquer.</p></div>
+          <div class="quality"><span class="quality__n">04</span><strong>Créativité</strong><p>Proposer des solutions, pas seulement des tickets.</p></div>
+          <div class="quality"><span class="quality__n">05</span><strong>Esprit d’analyse</strong><p>Comprendre avant de coder.</p></div>
+          <div class="quality"><span class="quality__n">06</span><strong>Apprentissage continu</strong><p>2–4 h de veille par semaine suffisent.</p></div>
+          <div class="quality"><span class="quality__n">07</span><strong>Responsabilité</strong><p>Assumer le code livré — IA ou pas.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 15 — Message formateur -->
+    <section class="slide slide--finale" id="slide-15" data-title="Message du formateur" aria-label="Slide 15">
+      <div class="slide__inner">
+        <p class="eyebrow reveal">Conclusion</p>
+        <h2 class="title reveal reveal-delay-1">Le métier évolue.<br>Il ne disparaît pas.</h2>
+        <div class="finale-text reveal reveal-delay-2">
+          <p>
+            Les développeurs qui apprendront à travailler <em>avec</em> l’IA
+            auront davantage d’opportunités que ceux qui la rejetteront.
+          </p>
+          <p>
+            Le véritable objectif n’est plus d’écrire chaque ligne soi-même,
+            mais de <strong>concevoir des solutions utiles, fiables,
+            sécurisées et créatrices de valeur</strong>.
+          </p>
+        </div>
+        <div class="cta-box reveal reveal-delay-3">
+          <p>Choisissez un projet. Terminez-le. Déployez-le. Documentez-le.</p>
+          <p class="cta-box__sub">Puis recommencez — un peu mieux, un peu plus ambitieux.</p>
+        </div>
+        <p class="finale-sign reveal reveal-delay-4">— Votre guide CDA × IA · 2026–2030</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Navigation slide -->
+  <nav class="nav" aria-label="Navigation des slides">
+    <button class="nav__btn" id="btn-prev" type="button" aria-label="Slide précédente" disabled>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+      <span class="nav__btn-label">Précédent</span>
+    </button>
+
+    <div class="nav__center">
+      <div class="nav__ring" aria-hidden="true">
+        <svg class="nav__ring-svg" viewBox="0 0 48 48" width="48" height="48">
+          <circle class="nav__ring-bg" cx="24" cy="24" r="20"/>
+          <circle class="nav__ring-fill" id="progress-ring" cx="24" cy="24" r="20"
+            stroke-dasharray="125.6" stroke-dashoffset="125.6"/>
+        </svg>
+        <span class="nav__ring-num" id="nav-ring-num">1</span>
+      </div>
+      <div class="nav__dots" id="nav-dots" role="tablist" aria-label="Indicateurs de slides"></div>
+    </div>
+
+    <button class="nav__btn nav__btn--primary" id="btn-next" type="button" aria-label="Slide suivante">
+      <span class="nav__btn-label">Suivant</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </nav>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
